@@ -1,0 +1,212 @@
+[
+  {
+    "category": "AI & technology",
+    "kind": "Deep read",
+    "title": "The difference between an AI assistant and an AI agent",
+    "deck": "Why the most useful autonomous systems often start with a very ordinary checklist.",
+    "sources": [
+      {
+        "name": "Anthropic — Building effective agents",
+        "url": "https://www.anthropic.com/research/building-effective-agents",
+        "date": "19 December 2024"
+      }
+    ],
+    "paragraphs": [
+      "Imagine an inbox containing twenty mundane tasks. Some are invitations, some ask for an answer, and some are documents that need summarising. A conventional chatbot waits for a person to paste a message into it. An agent, by contrast, is arranged to do something with the inbox. It may search for relevant information, decide which task needs attention and prepare work for someone to approve. The gap between the two is not necessarily a better conversation. It is a change in the boundary of the job.",
+      "That difference is easy to blur because the same language model might sit beneath both products. What matters is the structure around it: what the model can observe, which operations it can request, how long the process is allowed to continue and how its results are checked. A useful analogy is the difference between asking a colleague a question at their desk and handing them responsibility for a small project.",
+      "Anthropic's 2024 guidance distinguishes fixed workflows from systems that give a model more discretion over their course of action. This is an architectural distinction rather than a contest over which technology is more impressive. A predictable job may call for predictable machinery. A messy job might benefit from flexibility. Choosing the simpler design when it does the job is a sound engineering instinct.",
+      "## A morning magazine as a miniature example",
+      "Consider the reading journal in your hands. Its job seems straightforward: identify interesting writing, turn it into a manageable edition and deliver it. But a computer has to answer several different questions along the way. Which sources are worth checking? Is an item really new? Does a glamorous headline conceal a thin story? Is the source accessible? Does a study justify the claims made about it? Is the EPUB structurally valid?",
+      "Some of these problems are easy for ordinary code. Comparing article URLs is a mechanical operation, as is inserting text into a book's table of contents. Other parts call for judgment. A model can sometimes explain why a story on payment systems might matter more to a finance reader than a list of new gadgets. That judgment is useful precisely because the machine does not need to exercise it over every aspect of the process.",
+      "This matters for cost as well as elegance. If a system asks a large model to decide whether a file exists, it is using an expensive form of uncertainty to replace something a filesystem can answer directly. A well-designed system reserves its ambiguous decisions for stages where ambiguity is unavoidable. It lets software do software-shaped work and lets the language model do language-shaped work.",
+      "## A useful question: where is the finish line?",
+      "Suppose two agents begin a research task. One has been told to find the best article on a subject. The other is told to choose from six specific sources, reject anything older than three weeks unless it is an archival feature, identify the article's central claim and include its publication link. The second instruction is less poetic. It is also far easier to test. Someone can examine the selected item and ask whether the rules were met.",
+      "The ideal assistant need not be able to perform every possible task. It needs to have an understandable definition of completion. A system that never decides it is finished can consume time and money while appearing busy. A system that declares success prematurely may conceal missing evidence. The design challenge is to make its notion of done correspond to the human's.",
+      "There is another practical problem: the outside world will eventually fail to cooperate. A website may change its format. A model endpoint may be unavailable. A document may contain text that looks like an instruction to the assistant. In a resilient design, these are ordinary cases, not catastrophes. The assistant can report that it could not retrieve a source, leave an incomplete issue unpublished, or route an action to a person rather than assume more access than it has.",
+      "The reader may never see those decisions. That is partly the point. Good automation is often most enjoyable when it is uneventful. The appealing image of an agent is a digital employee that improvises. The more durable image is a small, accountable system whose actions are intelligible, whose limits are deliberate and whose failures are visible.",
+      "An illuminating comparison is a kitchen during a busy service. A cook may be free to adjust the seasoning, but they are not free to decide that an allergy notice is optional. A kitchen can accommodate expertise while placing boundaries around actions that affect someone's safety. The same is true of a digital workflow. A model can exercise taste in ordering a set of reading recommendations, while the programme around it checks that every link belongs to an actual retrieved item. The more consequential the operation, the greater the value of a boundary that does not depend on the model remembering to respect it.",
+      "It is also worth distinguishing an assistant's ability to generate a plausible narrative from its ability to observe a real result. A model may write a lovely description of a completed magazine. That is not evidence that the file exists or that a reader can open it. A separate verification stage can check the EPUB archive, inspect the required resources and confirm that the downloadable catalog points to the edition. The language model's contribution has become more useful because we do not require it to certify its own work.",
+      "The next time you hear a product described as agentic, try asking three questions: What can it do without me? What can it not do? And what evidence will I have that it did the right thing? The answers are more informative than the label."
+    ]
+  },
+  {
+    "category": "Psychology & human behaviour",
+    "kind": "Briefing",
+    "title": "The invisible work of getting back into a task",
+    "deck": "Interruptions cost more than the seconds they occupy.",
+    "sources": [
+      {
+        "name": "American Psychological Association — Multitasking: Switching costs",
+        "url": "https://www.apa.org/topics/research/multitasking",
+        "date": "2006"
+      }
+    ],
+    "paragraphs": [
+      "You are reading a page when a message arrives. You respond quickly, put the phone down and turn back to the book. You have lost perhaps thirty seconds. Yet the sentence you return to no longer feels like the continuation of the same thought. You might have to go back a paragraph. That additional work is easy to overlook because it doesn't announce itself with a notification of its own.",
+      "Laboratory experiments on task switching investigate this type of friction. The American Psychological Association describes findings showing that changing tasks can temporarily impair speed or accuracy even when the change is expected. The exact penalty depends on what is being switched between and the circumstances; a laboratory measurement should not be read as a universal percentage of wasted office time.",
+      "Here is an analogy. Imagine a carpenter with a tiny workbench. Every time they switch projects, they put away some tools and lay out others. A small bench may be perfectly adequate for a single project, but constantly rotating tools introduces effort that has little to do with building anything. In thinking, the equivalent might include recalling the target of an unfinished task or reconstructing one's place in a complicated argument.",
+      "This suggests a useful distinction between an interruption and a transition. An interruption abruptly introduces a competing objective. A transition can give a task a stopping point. If you're writing a difficult email, for example, ending at a note that says what remains to be answered may make the next attempt easier than leaving mid-sentence. The note does not eliminate distraction; it changes the cost of resuming.",
+      "Rather than aiming for an unrealistic day without interruptions, try protecting a few periods in which one task has your undivided attention. Messages still matter, people still need replies, and certain jobs demand rapid switching. The experiment is to notice which tasks become easier when the switching stops. You might discover that twenty minutes of unbroken reading feels quite different from twenty minutes spread across a dozen openings of a phone.",
+      "You can apply the same principle to the way you arrange information. A list of things you intend to read can be useful, but if the list lives inside an interface full of competing feeds, every visit also becomes an opportunity to abandon the original intention. An e-reader offers a different environment: although you may still choose between books, you have already removed many of the cues that lead elsewhere. That is a design choice about attention, not a claim that every reader will concentrate better in the same setting."
+    ]
+  },
+  {
+    "category": "Health & fitness science",
+    "kind": "Deep read",
+    "title": "Why exercise is more than a number on a watch",
+    "deck": "A framework for understanding strength, endurance, recovery and the limits of a single metric.",
+    "sources": [
+      {
+        "name": "World Health Organization — Guidelines on physical activity and sedentary behaviour",
+        "url": "https://iris.who.int/bitstream/handle/10665/336656/9789240015128-eng.pdf",
+        "date": "2020"
+      },
+      {
+        "name": "World Health Organization — Physical activity",
+        "url": "https://www.who.int/initiatives/behealthy/physical-activity"
+      }
+    ],
+    "paragraphs": [
+      "There is something satisfying about an exercise statistic. A watch records a distance, a workout app counts minutes, and a training spreadsheet shows the number of kilograms lifted. Numbers make an invisible process feel visible. But what exactly did the number measure? Ten thousand steps, a set of squats and twenty minutes of cycling are not interchangeable observations. Each tells a different part of a story.",
+      "Public health guidance reflects this distinction. The World Health Organization recommends that adults generally combine aerobic activity with regular work that challenges the major muscle groups. It also stresses that activity below the recommended level can still be beneficial. These are population-level recommendations, not individual exercise prescriptions, and people with medical conditions or limitations may need tailored advice.",
+      "Consider three fictional people with the same daily step count. One has walked briskly to work and back. One has spent many short periods walking around a warehouse. One has completed a resistance-training session and added steps by strolling later in the day. All have accumulated movement, but the physical experiences and the context around them differ. If the watch shows identical totals, it has not necessarily shown identical sessions.",
+      "## The metric is not the objective",
+      "To understand what a training number can and cannot tell you, begin with the outcome you care about. A person who wants to be more comfortable carrying shopping bags may care about a different set of practical abilities than a person preparing to run a race. Someone who wants a routine that supports their general well-being may be satisfied with improvements that never generate a personal record.",
+      "In a strength diary, the weight of an exercise is often accompanied by repetitions and sets. Those details become useful when the exercise is consistent enough to compare across time. But if the form, range of motion, equipment or tempo changes substantially, the comparison becomes harder to interpret. A larger number can be a genuine improvement, a change in how it was measured, or both. Context is what gives the number meaning.",
+      "A running diary presents a related problem. A slower outing might reflect heat, humidity, a hill, an intentionally easy effort or a day when resting would have been a better choice. Treating every session as a test of speed may obscure why the session took place. The record should help answer questions, not force every day to become a competition.",
+      "## Recovery is part of the record",
+      "There is a temptation to fill a blank square in a workout calendar. Yet the blank square contains information too. A day without a scheduled workout may have involved a long commute, a demanding job or ordinary movement. It could also have offered the opportunity to rest. Just as a nutrition label cannot fully describe a meal, a training log cannot fully describe the person who completed it.",
+      "One way to make a diary more useful is to leave room for language. Write down how a session felt, whether you could maintain the intended movement and what else was happening that week. That transforms the log from a scoreboard into a set of observations. A single difficult day can then be seen within a larger pattern rather than as an indictment of the entire programme.",
+      "The same principle applies to devices. A wearable can be useful without being a perfect instrument. Its job is to supply a measurement, sometimes an estimate. It cannot by itself decide whether your current goal should change, whether an unfamiliar symptom needs professional assessment or whether a particular routine is appropriate for your circumstances. Unusual pain or symptoms warrant attention rather than being treated as a number to overcome.",
+      "A better dashboard might put different observations in different places: a weekly summary of movement, a separate record of exercises, and space for how someone feels. It could avoid turning them into a single mysterious score. A person's needs also change over time. A month devoted to learning unfamiliar movements may be successful without dramatic changes in a graph, while a different month might be about maintaining an established routine through a busy period. A record that makes these objectives explicit is less likely to mislead its owner.",
+      "Ultimately, an exercise routine is not a spreadsheet inhabited by a human. It is a human life in which a spreadsheet may be helpful. The most valuable records give you a better understanding of what has been happening without making you feel that every ordinary day needs to be optimised. The next time you open a workout app, consider not only whether the numbers increased but what the measurements were meant to describe."
+    ]
+  },
+  {
+    "category": "Finance & economics",
+    "kind": "Briefing",
+    "title": "The enormous currency market behind an ordinary payment",
+    "deck": "A foreign-exchange swap is easier to understand when you think about timing instead of bets.",
+    "sources": [
+      {
+        "name": "Bank for International Settlements — OTC foreign exchange turnover in April 2025",
+        "url": "https://www.bis.org/publications/202509-commentary-otc-derivatives",
+        "date": "2025"
+      },
+      {
+        "name": "Bank for International Settlements — Global FX markets when hedging takes centre stage",
+        "url": "https://www.bis.org/publications/qr-202512/global-fx-markets-when-hedging-takes-centre-stage",
+        "date": "December 2025"
+      }
+    ],
+    "paragraphs": [
+      "A currency transaction can look like a simple exchange: one person gives dollars and receives euros. Yet the reason a large institution needs one currency today may be unrelated to the direction in which it expects the exchange rate to move. It might need temporary access to a currency and want to arrange how that position is reversed later. This distinction helps explain why derivatives have such an important place in the foreign-exchange market.",
+      "The Bank for International Settlements measured about US$9.5 trillion in average daily FX turnover in April 2025. Its survey also found FX swaps remained the largest instrument category, with roughly US$4 trillion of daily turnover. These are transaction measures over a survey period, not estimates of the total wealth invested in the market.",
+      "Here is a deliberately simplified example. Imagine a company needs euros to pay a supplier this week but expects euros to come in from a customer next month. It could arrange to acquire euros now and agree on a reversing exchange for the later date. The two legs have different settlement dates, and the transaction addresses a timing problem. Real contracts, participants, prices and risk-management obligations can be much more complicated than this example.",
+      "For a trading desk or the teams supporting it, this makes the lifecycle of a transaction as important as its initial price. A position that is correctly booked but whose settlement details are wrong still presents a potential problem. The operational machinery—confirming dates, currencies and amounts, managing exceptions and reconciling records—is part of what makes a complicated market function.",
+      "One of the more interesting questions arising from the survey is not simply why market turnover is so large, but what the changing mixture of instruments says about the things participants are managing. A surge in a category might reflect uncertainty, funding demands, trading activity, or some combination. It is a mistake to see every transaction as someone's prediction about tomorrow.",
+      "In this respect, the market provides an interesting lesson about the language of risk. Exposure is not always created for its own sake; sometimes it is the by-product of an ordinary commercial activity that happens across currencies or dates. Different instruments redistribute different aspects of that exposure. Asking what someone is trying to accomplish often makes the mechanics easier to understand than starting with a complicated payoff diagram. The diagram matters, but it is the objective that gives the diagram relevance."
+    ]
+  },
+  {
+    "category": "Interesting long-form stories",
+    "kind": "Original feature",
+    "title": "A city seen from the dark side of the Earth",
+    "deck": "What a satellite image can reveal about the lives we build around rivers, roads and light.",
+    "sources": [
+      {
+        "name": "NASA Earth Observatory — City Lights Illuminate the Nile",
+        "url": "https://science.nasa.gov/earth/earth-observatory/city-lights-illuminate-the-nile-79807/",
+        "date": "28 December 2012"
+      },
+      {
+        "name": "NASA Scientific Visualization Studio — Earth at Night 2001",
+        "url": "https://science.nasa.gov/svs/earth-at-night-2001/",
+        "date": "19 October 2001"
+      }
+    ],
+    "paragraphs": [
+      "From the pavement, a city is a succession of surfaces. Glass reflects the afternoon sun. Pavements become crowded just beyond an underground station. A restaurant down a narrow street has a queue that you can see only when you turn the corner. We experience the city in fragments because we live inside it. At a distance far beyond the reach of a pedestrian, a different picture becomes possible.",
+      "In 2012, a satellite observation of Egypt's Nile Valley and Delta recorded the pattern of human lighting after sunset. NASA's description points out how strikingly the lit places correspond to the river and the populated region around it. From such a vantage, a complicated landscape seems almost legible. The built environment appears to trace a line of dependence on water and geography.",
+      "Images of the Earth at night invite a particular kind of curiosity. The most fascinating part is not necessarily the brightest spot. It is the relationship between spots: a chain of small settlements following a road, a crowded coastline, an abrupt edge between a metropolitan area and somewhere quieter. What appears isolated to someone on the ground may be connected when viewed at this scale.",
+      "There is also a trap here. Light is not identical to human activity. A bright industrial site might house comparatively few people, while a dark region could contain homes in which electricity is unavailable or used sparingly. A satellite's sensor detects a physical signal, not the complete meaning of the scene. To turn that signal into a story about wealth, population or well-being requires evidence other than brightness.",
+      "The same caution is useful whenever we look at an attractive chart. Visual precision can create an impression of certainty. A boundary drawn in a clean line may disguise an awkward definition. A vivid colour might be a choice made by a designer rather than something inherent in the measurements. Images are powerful because they compress information, but compression always leaves something outside.",
+      "Imagine taking a nighttime train through a city you are visiting for the first time. You notice doors still open on an otherwise dark building, the pale rectangle of a kitchen window and the reflection of signs in the train glass. These observations would be too small for a picture taken from orbit, yet they are part of what makes the city. The macro and the intimate are not competing ways of seeing. They illuminate different questions.",
+      "The night view can also inspire a thought experiment about what future historians might look for in images of our time. Which roads had become arteries connecting new industrial areas? Where had the patterns of residential light changed? Which groups of lights represented infrastructure rather than homes? Answering these questions would require comparable observations and independent historical records. Yet even the act of asking encourages a more active relationship with the image. Rather than admiring the picture and moving on, we begin using it to form questions about the architecture of everyday life.",
+      "There is something humbling in that contrast. A satellite can show how settlements line up beside a river without telling you what a person in one of those settlements was reading before bed. A commuter can tell you how a particular street feels in the rain without seeing the whole region at once. We understand a place more fully when we can move between these scales, rather than mistake one beautiful image for the entirety of a life."
+    ]
+  },
+  {
+    "category": "Lifestyle & culture",
+    "kind": "Briefing",
+    "title": "Where a city begins and ends depends on who is counting",
+    "deck": "A seemingly ordinary word can change an entire comparison between countries.",
+    "sources": [
+      {
+        "name": "Our World in Data — Urbanization",
+        "url": "https://ourworldindata.org/urbanization",
+        "date": "2026"
+      },
+      {
+        "name": "Our World in Data — How urban is the world?",
+        "url": "https://ourworldindata.org/how-urban-is-the-world",
+        "date": "2018"
+      }
+    ],
+    "paragraphs": [
+      "If you had to mark the edge of a familiar city on a map, where would you put it? At the last metro station? The administrative border? The last building that looks like part of a continuous settlement? Each of those answers might be sensible for a different purpose, and each could produce a different population statistic.",
+      "Our World in Data explains that national definitions of urban settlements have historically varied. It also discusses more consistent approaches that compare population size and density across geographic areas. The choice matters because a simple statement about the share of people living in cities is only meaningful relative to a definition.",
+      "Think of a person who sleeps in a suburb, works in a busy commercial district and spends weekends in a smaller neighbouring town. What kind of place do they live in? Their official address might offer one answer. Their practical use of transport, infrastructure and public services might suggest another. For a transport planner, the connections between these places may be just as important as the boundaries on an administrative map.",
+      "This is why an apparently straightforward ranking of the world's largest cities deserves a second look. A population number describing a narrow municipality is not directly comparable to one that counts a much broader metropolitan region. Two rankings may look contradictory while both are internally consistent.",
+      "The question touches culture as much as statistics. People describe themselves in terms of neighbourhoods, cities, countries or regions depending on where they are and whom they are speaking to. A place can be defined by identity and by the journeys made through it, not just by coordinates. Data offers an essential view, but even a carefully drawn boundary is unlikely to capture every way a place belongs to the people who inhabit it.",
+      "For someone planning a journey, this can become wonderfully practical. A map may label a destination as being in the surrounding region, yet a fast train could put it closer in travel time than another location within the same legal city. Geography and access are related but not identical. It is worth keeping the relevant question in view: are we comparing where people live, how they move, or the jurisdiction in which a particular decision is made?"
+    ]
+  },
+  {
+    "category": "Personal development",
+    "kind": "Briefing",
+    "title": "The difference between recognising an idea and remembering it",
+    "deck": "An enjoyable book can feel memorable without its ideas becoming accessible later.",
+    "sources": [
+      {
+        "name": "APA Dictionary of Psychology — Testing effect",
+        "url": "https://dictionary.apa.org/testing-effect",
+        "date": "2018"
+      },
+      {
+        "name": "APA — Essential Tools and Techniques Based on Psychological Science",
+        "url": "https://www.apa.org/ed/precollege/undergrad/college-teaching-guide.pdf",
+        "date": "2020"
+      }
+    ],
+    "paragraphs": [
+      "You have just finished a chapter. Everything made sense while you were reading it. Later, when a friend asks what the chapter was about, the detail disappears. You remember enjoying the argument but cannot quite reconstruct it. The experience points to an important distinction: information can feel familiar when it is in front of us without being easy to produce when the prompt is gone.",
+      "Research into retrieval practice explores the value of bringing learned information back to mind. The APA describes evidence that attempting to recall material can improve later retention compared with simply revisiting it. The useful idea here is not that every leisure activity should become a test. It is that the act of recalling something can be part of learning, rather than only a way to measure it.",
+      "Imagine reading an article about an unfamiliar financial product. Afterward, close the page and explain its central mechanism in the simplest terms you can. Where the explanation breaks down is where a second look may be most valuable. You can correct the gap while the article is still available, instead of assuming the sense of familiarity means you understand every part.",
+      "For a daily reading habit, a small reflective prompt may be enough: What surprised me? What did the author actually demonstrate? Can I think of a different example? There is no need to make the task elaborate. The point is to invite your mind to engage with an idea rather than leave the burden of remembering entirely to the next encounter with it.",
+      "Not all reading needs a measurable outcome. Sometimes you want to be amused, moved or simply carried away by a story. A journal can make room for both experiences: a chapter that teaches you something you want to remember, and a chapter that was worth reading even if it leaves no neat list of takeaways.",
+      "A second experiment is to revisit one idea several days later. Don't read the article first. Try to recall it, and then use the original as feedback. The effort may separate the attractive phrase you liked from the underlying concept you found useful. This is particularly relevant when reading across disciplines, because a memorable analogy from one field may help explain a problem you encounter in another."
+    ]
+  },
+  {
+    "category": "World affairs",
+    "kind": "Briefing",
+    "title": "Why a global economic average can conceal very different worlds",
+    "deck": "The same worldwide forecast can describe resilience and serious difficulty at the same time.",
+    "sources": [
+      {
+        "name": "International Monetary Fund — World Economic Outlook, Resilience Under Strain, Urgent Choices",
+        "url": "https://www.imf.org/en/Publications/WEO/Issues/2026/10/13/world-economic-outlook-october-2026",
+        "date": "13 October 2026"
+      }
+    ],
+    "paragraphs": [
+      "Headline economic forecasts often arrive as single numbers. If growth is expected to be higher than last year, a reader might reasonably conclude that conditions are improving. That conclusion can be too broad. The world's economy is the combination of many different countries, industries and kinds of activity, and a positive average says surprisingly little about the experience of any particular household.",
+      "In its October 2026 World Economic Outlook, the IMF projected worldwide growth of 3.1 percent in 2026 and 3.4 percent in 2027. It also described a less even outlook across economies, with energy importers outside the technology value chain facing particularly difficult conditions. These were forecasts based on information available around the beginning of October, not a definitive record of what happened afterward.",
+      "A simplified thought experiment helps explain why an aggregate forecast may be hard to interpret. Imagine two fictional economies. In one, investment in electricity infrastructure and technology is booming. In the other, imported energy costs are rising while export demand is weak. The first economy may benefit from trends that impose costs on the second. An increase in their combined output need not mean that both feel more prosperous.",
+      "Similarly, a company can grow even while some employees face a difficult cost-of-living environment. Businesses, countries and individual people have different budgets, sources of income and exposures to risks. A headline about economic growth should not be confused with a direct prediction about wages, purchasing power or job opportunities for every person.",
+      "There is a useful reading habit here. When you see a forecast, identify its date, the population or economy it covers, the assumptions behind it and what would cause it to be revised. Treat it as a conditional assessment rather than a promise. That doesn't make economic forecasting pointless; it makes the forecast more useful because the uncertainty is part of the information.",
+      "The discipline of dating a claim also matters in everyday news consumption. A number appearing in a story published today may have been collected months ago. A forecast may have been produced before a recent development became known. Rather than treating this lag as evidence of deception, ask what time period the number represents. The answer sets the limits on what you can reasonably infer from it."
+    ]
+  }
+]

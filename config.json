@@ -1,0 +1,84 @@
+{
+  "timezone": "Asia/Singapore",
+  "target_words": 4600,
+  "max_stories": 9,
+  "max_age_days": 21,
+  "keep_issues": 30,
+  "feeds": [
+    {
+      "source": "Ars Technica",
+      "category": "AI & technology",
+      "url": "https://arstechnica.com/ai/feed/"
+    },
+    {
+      "source": "MIT News",
+      "category": "AI & technology",
+      "url": "https://news.mit.edu/rss/topic/artificial-intelligence2"
+    },
+    {
+      "source": "OpenAI",
+      "category": "AI & technology",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "source": "PsyPost",
+      "category": "Psychology & human behaviour",
+      "url": "https://www.psypost.org/feed/"
+    },
+    {
+      "source": "ScienceDaily",
+      "category": "Psychology & human behaviour",
+      "url": "https://www.sciencedaily.com/rss/mind_brain.xml"
+    },
+    {
+      "source": "ScienceDaily",
+      "category": "Health & fitness science",
+      "url": "https://www.sciencedaily.com/rss/health_medicine/fitness.xml"
+    },
+    {
+      "source": "NIH Research Matters",
+      "category": "Health & fitness science",
+      "url": "https://www.nih.gov/research-training/medical-research-initiatives/nih-research-matters/feed"
+    },
+    {
+      "source": "BIS",
+      "category": "Finance & economics",
+      "url": "https://www.bis.org/doclist/all_publs.rss"
+    },
+    {
+      "source": "IMF Blog",
+      "category": "Finance & economics",
+      "url": "https://www.imf.org/en/Blogs/rss"
+    },
+    {
+      "source": "Ars Features",
+      "category": "Interesting long-form stories",
+      "url": "https://feeds.arstechnica.com/arstechnica/features"
+    },
+    {
+      "source": "Aeon",
+      "category": "Interesting long-form stories",
+      "url": "https://aeon.co/feed.rss"
+    },
+    {
+      "source": "NPR",
+      "category": "Lifestyle & culture",
+      "url": "https://feeds.npr.org/1008/rss.xml"
+    },
+    {
+      "source": "The Marginalian",
+      "category": "Personal development",
+      "url": "https://www.themarginalian.org/feed/"
+    },
+    {
+      "source": "NPR",
+      "category": "World affairs",
+      "url": "https://feeds.npr.org/1004/rss.xml"
+    },
+    {
+      "source": "UN News",
+      "category": "World affairs",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml"
+    }
+  ]
+}
