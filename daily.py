@@ -68,37 +68,44 @@ def gather(today, history):
     return [dict(x,id=i+1) for i,x in enumerate(selected)]
 
 
+
 def ai(system, data, max_tokens=2200):
     from urllib.error import HTTPError
 
-    key = os.environ.get("OPENROUTER_API_KEY")
+    key = os.environ.get("GEMINI_API_KEY")
     if not key:
-        raise RuntimeError("OPENROUTER_API_KEY missing")
+        raise RuntimeError("GEMINI_API_KEY missing")
 
-    models = [
-        "google/gemma-4-31b-it:free",
-        "google/gemma-4-26b-a4b-it:free",
-        "openrouter/free"
-    ]
+    url = (
+        "https://generativelanguage.googleapis.com/v1beta/"
+        "models/gemini-3.1-flash-lite:generateContent"
+    )
 
-    for model in models:
-        try:
-            msg = {
-                "model": model,
-                "messages": [
-                    {"role": "system", "content": system},
-                    {"role": "user", "content": json.dumps(data)}
-                ],
-                "max_tokens": max(4500, max_tokens * 2),
-                "temperature": 0.3,
-                "response_format": {"type": "json_object"}
+    payload = {
+        "systemInstruction": {
+            "parts": [{"text": system}]
+        },
+        "contents": [{
+            "role": "user",
+            "parts": [{"text": json.dumps(data)}]
+        }],
+        "generationConfig": {
+            "temperature": 0.3,
+            "maxOutputTokens": max(1200, max_tokens * 2),
+            "responseMimeType": "application/json",
+            "thinkingConfig": {
+                "thinkingLevel": "MINIMAL"
             }
+        }
+    }
 
+    for attempt in range(3):
+        try:
             req = Request(
-                "https://openrouter.ai/api/v1/chat/completions",
-                data=json.dumps(msg).encode(),
+                url,
+                data=json.dumps(payload).encode(),
                 headers={
-                    "Authorization": "Bearer " + key,
+                    "x-goog-api-key": key,
                     "Content-Type": "application/json"
                 }
             )
@@ -106,32 +113,32 @@ def ai(system, data, max_tokens=2200):
             with urlopen(req, timeout=120) as r:
                 result = json.load(r)
 
-            choice = result["choices"][0]
-            content = choice["message"]["content"]
+            candidate = result["candidates"][0]
+            parts = candidate["content"]["parts"]
+            content = "".join(
+                part.get("text", "") for part in parts
+                if not part.get("thought", False)
+            )
 
-            if not isinstance(content, str) or not content.strip():
-                print("Empty response:", model,
-                      choice.get("finish_reason"))
-                continue
+            parsed = json.loads(content)
 
-            first = content.find("{")
-            last = content.rfind("}")
-
-            if first < 0 or last < first:
-                continue
-
-            parsed = json.loads(content[first:last + 1])
             if isinstance(parsed, dict):
                 return parsed
 
         except HTTPError as exc:
-            print("AI HTTP error:", model, exc.code)
+            print("Gemini HTTP error:", exc.code)
+            if exc.code not in (429, 500, 502, 503, 504):
+                raise RuntimeError(
+                    "Gemini request failed: HTTP " + str(exc.code)
+                ) from None
+
         except Exception as exc:
-            print("AI retry:", model, type(exc).__name__)
+            print("Gemini retry:", type(exc).__name__)
 
-        time.sleep(5)
+        if attempt < 2:
+            time.sleep(20)
 
-    raise RuntimeError("All free AI models unavailable")
+    raise RuntimeError("Gemini generation unavailable")
 
 def editor_select(*args):
     try:
